@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://your-domain.example/</loc></url>
-<url><loc>https://your-domain.example/about.html</loc></url>
-<url><loc>https://your-domain.example/services.html</loc></url>
-<url><loc>https://your-domain.example/portfolio.html</loc></url>
-<url><loc>https://your-domain.example/gallery.html</loc></url>
-<url><loc>https://your-domain.example/videos.html</loc></url>
-<url><loc>https://your-domain.example/news.html</loc></url>
-<url><loc>https://your-domain.example/contact.html</loc></url>
+<url><loc>https://noam4.github.io/si-amigo/</loc></url>
+<url><loc>https://noam4.github.io/si-amigo/about.html</loc></url>
+<url><loc>https://noam4.github.io/si-amigo/services.html</loc></url>
+<url><loc>https://noam4.github.io/si-amigo/portfolio.html</loc></url>
+<url><loc>https://noam4.github.io/si-amigo/gallery.html</loc></url>
+<url><loc>https://noam4.github.io/si-amigo/videos.html</loc></url>
+<url><loc>https://noam4.github.io/si-amigo/news.html</loc></url>
+<url><loc>https://noam4.github.io/si-amigo/contact.html</loc></url>
 </urlset>
